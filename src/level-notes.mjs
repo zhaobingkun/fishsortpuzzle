@@ -3548,6 +3548,152 @@ const replacementLevelNotes = {
       ['Which special objects are visible?', 'Two rainbow question-mark bubbles appear on the right and lower-middle board. A chained group marked 1 sits near the lower left, with a gold key visible on the lower right.'],
       ['What confirms the recording reaches the end?', 'At about 7:02, the home screen shows Level 49 ready to start. That confirms the recording completes Level 48 without claiming that its exact board is universal across versions.']
     ]
+  },
+  54: {
+    videoId: 'iLya22AP8tc', checkedOn: '2026-12-02', seconds: 10, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 730, label: 'Confirm the Level 55 home screen after Level 54 is completed' }],
+    description: 'Level 54 replacement notes show 5/183, two active orders, an empty holding bar, question-mark bubbles, and ice around the upper-left order area.',
+    sections: [
+      ['What identifies the Level 54 board?', 'At about 0:10, the header reads Level 54 and the progress counter reads 5/183. Two order portraits are active beneath the bowls, while the other two bowls remain plus slots.'],
+      ['Which objects help align the opening?', 'The holding bar is empty. Rainbow question-mark bubbles appear on the left side of the board, and ice fragments are visible around the upper-left order area. Use these landmarks together rather than relying on fish color alone.'],
+      ['What confirms the recording reaches the end?', 'Near 12:10, the recording returns to the home screen with Level 55 ready. This confirms the video covers Level 54 through completion; the written observations are still a checkpoint guide, not an independently tested tap sequence.']
+    ]
+  },
+  58: {
+    videoId: 'jFXzpxqXfzI', checkedOn: '2026-12-02', seconds: 12, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 382, label: 'Confirm the Level 59 home screen after Level 58 is completed' }],
+    description: 'Level 58 replacement notes capture 2/183, blue and green order portraits, an empty holding bar, a chained group, a key, and a rainbow question-mark bubble.',
+    sections: [
+      ['What is visible near the start?', 'At about 0:12, the header reads Level 58 and progress is 2/183. The blue-toned order shows 0/3 and the green order shows 2/3, with two unused plus bowls beside them.'],
+      ['Where are the lock landmarks?', 'A chained group marked 1 sits on the left-middle board and a gold key appears closer to the center. A rainbow question-mark bubble is visible lower left. Their positions are recorded without assuming the exact unlock rule.'],
+      ['How was full coverage checked?', 'At about 6:23, the home screen shows Level 59 ready to start. That verifies the recording completes Level 58, while players should still compare their opening board because app builds can vary.']
+    ]
+  },
+  62: {
+    videoId: 'okfUwdhtFec', checkedOn: '2026-12-02', seconds: 11, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 375, label: 'Confirm the Level 63 home screen after Level 62 is completed' }],
+    description: 'Level 62 replacement notes show the 0/183 opening, blue and black-white orders, an empty holding bar, and a lower frozen group marked 4.',
+    sections: [
+      ['What confirms the Level 62 opening?', 'At about 0:11, the header reads Level 62 and progress is 0/183. The blue portrait and black-and-white portrait both show 0/3, and the other two bowls remain plus slots.'],
+      ['Which obstacle anchors the lower board?', 'A large frozen circular group marked 4 appears toward the lower left. Blue, black-and-white, green, orange, purple, and turtle-shaped pieces are visible in separate bubbles, so the full silhouette matters when comparing targets.'],
+      ['What proves the recording reaches the finish?', 'Near 6:15, the recording has returned to the home screen with Level 63 ready. This confirms Level 62 is completed in the video without turning the checkpoint notes into a claimed universal solution.']
+    ]
+  },
+  66: {
+    videoId: 'Io58iPmBaMw', checkedOn: '2026-12-02', seconds: 10, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 570, label: 'Confirm the Level 66 victory screen at 183/183' }],
+    description: 'Level 66 replacement notes record the 0/183 opening, green and blue orders, an empty holding bar, and a central rainbow question-mark bubble.',
+    sections: [
+      ['What does the opening counter show?', 'At about 0:10, the header reads Level 66 and progress is 0/183. The green order and blue order both show 0/3, with two unused plus bowls to the right.'],
+      ['Which board feature is easiest to locate?', 'A rainbow question-mark bubble sits around the lower-middle board. Several blue designs share the screen, including striped and round silhouettes, so match the body shape in the portrait rather than selecting by color alone.'],
+      ['What completion evidence was visible?', 'At about 9:31, the recording displays VICTORY with 183/183 behind the overlay. That confirms the video finishes Level 66; the notes remain an observed opening reference rather than a reproduced move list.']
+    ]
+  },
+  74: {
+    videoId: 'bJHQZFcIMag', checkedOn: '2026-12-02', seconds: 10, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 323, label: 'Confirm the Level 75 home screen after Level 74 is completed' }],
+    description: 'Level 74 replacement notes show 0/183, green-fish and starfish orders, an empty holding bar, multiple starfish blockers, and a lower group marked 4.',
+    sections: [
+      ['Which orders open Level 74?', 'At about 0:10, the header reads Level 74 and progress is 0/183. A green fish portrait and an orange starfish portrait both show 0/3, while the remaining two bowls are plus slots.'],
+      ['Which obstacles make this board distinctive?', 'Orange starfish shapes are spread across several middle groups, and a lower-right bubble carries a visible 4 marker. These are reliable layout landmarks, but the number is not treated as a proven move count or unlock rule.'],
+      ['How was the ending checked?', 'Near 5:24, the home screen shows Level 75 ready to start. That confirms the recording completes Level 74 while leaving version-dependent move order to the video itself.']
+    ]
+  },
+  78: {
+    videoId: '2rD2ZhjNXdA', checkedOn: '2026-12-02', seconds: 13, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 295, label: 'Confirm the Level 79 home screen after the Level 78 segment' }],
+    description: 'Level 78 compilation notes capture 13/183, two active orders, an empty holding bar, ice effects, and a lower rainbow question-mark bubble.',
+    sections: [
+      ['What identifies the first compilation segment?', 'At about 0:13, the header reads Level 78 and progress is 13/183. Two order portraits are visible beneath the bowls and the holding bar is empty.'],
+      ['Which effects and objects are visible?', 'Ice fragments pass through the upper-middle board, and a rainbow question-mark bubble appears toward the lower left. Green, blue-striped, red, and yellow-striped fish remain in separate groups around those landmarks.'],
+      ['Where does the segment end?', 'At about 4:56, the recording shows the home screen with Level 79 ready. This confirms the first segment covers Level 78 before the compilation moves to a later recorded level.']
+    ]
+  },
+  82: {
+    videoId: '2rD2ZhjNXdA', checkedOn: '2026-12-02', seconds: 305, counterGoal: 183,
+    description: 'Level 82 compilation notes show the 0/183 opening with two active orders, an empty holding bar, a chained group, a nearby key, and a rainbow question-mark bubble.',
+    sections: [
+      ['What confirms the Level 82 segment?', 'At about 5:05, the header reads Level 82 and progress is 0/183. Both visible order portraits show 0/3, and the other two bowls remain plus slots.'],
+      ['Where are the special objects?', 'A chained group marked 1 sits near the lower left, with a gold key visible just to its right. A rainbow question-mark bubble appears around the middle-right area, giving three clear landmarks for version comparison.'],
+      ['How should the compilation timestamp be used?', 'The 5:05 jump lands on the reviewed Level 82 opening rather than replaying Level 78. Follow the segment from there and compare the order portraits and lock positions before copying later selections.']
+    ]
+  },
+  86: {
+    videoId: '2rD2ZhjNXdA', checkedOn: '2026-12-02', seconds: 788, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 1195, label: 'Confirm the Level 87 home screen after Level 86 is completed' }],
+    description: 'Level 86 compilation notes show the 0/183 opening, blue and black-white orders, an empty holding bar, a frozen group marked 3, and rainbow question-mark bubbles.',
+    sections: [
+      ['What is visible at the Level 86 jump?', 'At about 13:08, the header reads Level 86 and progress is 0/183. The blue order and black-and-white order both show 0/3, with two plus bowls beside them.'],
+      ['Which lower-board objects stand out?', 'A large frozen group marked 3 occupies the lower-left area. Rainbow question-mark bubbles appear in the lower groups, while several blue silhouettes require comparison by fins and body shape.'],
+      ['What confirms the final segment completes?', 'Near 19:56, the home screen shows Level 87 ready to start. This confirms the compilation finishes Level 86 before ending.']
+    ]
+  },
+  90: {
+    videoId: 'TSBnhAMRCmc', checkedOn: '2026-12-02', seconds: 12, counterGoal: 183,
+    description: 'Level 90 compilation notes capture 3/183, two active orders, an empty holding bar, and multiple fish covered by bright beach-ball shapes.',
+    sections: [
+      ['What identifies the first segment?', 'At about 0:12, the header reads Level 90 and progress is 3/183. One multicolored order is already complete at 3/3 while the second visible order remains 0/3.'],
+      ['Which mechanic dominates the board?', 'Multiple fish are covered by bright beach-ball-like shapes across the middle and lower groups. The holding bar is empty, so these covered pieces are the clearest opening landmark for comparing versions.'],
+      ['How should this checkpoint be interpreted?', 'The frame records the visible opening state inside a three-level compilation. It does not establish what is under every covered piece or claim that the same tap order works on a changed board.']
+    ]
+  },
+  94: {
+    videoId: 'TSBnhAMRCmc', checkedOn: '2026-12-02', seconds: 640, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 1000, label: 'Confirm the Level 95 home screen after the Level 94 segment' }],
+    description: 'Level 94 compilation notes show 1/183, green and pale-blue orders, an empty holding bar, frozen groups, and beach-ball-covered fish.',
+    sections: [
+      ['What is visible at the Level 94 jump?', 'At about 10:40, the header reads Level 94 and progress is 1/183. The green order shows 1/3 and the pale-blue order shows 0/3, while the holding bar is empty.'],
+      ['Which obstacles provide landmarks?', 'A frozen group marked 3 appears on the right and another marked group sits near the lower left. Bright beach-ball-covered fish remain in the middle and lower-right groups.'],
+      ['Where does this segment finish?', 'At about 16:40, the recording shows the home screen with Level 95 ready. This confirms the Level 94 segment reaches its completion before the final compilation segment.']
+    ]
+  },
+  98: {
+    videoId: 'TSBnhAMRCmc', checkedOn: '2026-12-02', seconds: 1038, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 1435, label: 'Confirm the Level 98 victory screen at 183/183' }],
+    description: 'Level 98 compilation notes capture 4/183, octopus and blue-fish orders, an empty holding bar, rainbow question-mark bubbles, and yellow submarine-shaped pieces.',
+    sections: [
+      ['What identifies the Level 98 segment?', 'At about 17:18, the header reads Level 98 and progress is 4/183. The red octopus order and blue fish order each show 2/3, and the holding bar is empty.'],
+      ['Which pieces help align the board?', 'Rainbow question-mark bubbles appear on the left and lower-left areas. Several yellow submarine-shaped pieces are visible across the lower half alongside octopuses, blue fish, and black-and-white fish.'],
+      ['What completion evidence was checked?', 'Near 23:56, the recording shows VICTORY with 183/183 behind the overlay. That confirms the final segment completes Level 98.']
+    ]
+  },
+  102: {
+    videoId: 'II9BEEDCGZ0', checkedOn: '2026-12-02', seconds: 10, counterGoal: 183,
+    description: 'Level 102 compilation notes show the 0/183 opening, blue and purple orders, an empty holding bar, a chain-key pair, and several special pieces.',
+    sections: [
+      ['What confirms the Level 102 segment?', 'At about 0:10, the header reads Level 102 and progress is 0/183. The blue-toned order and purple order both show 0/3, with two plus bowls beside them.'],
+      ['Where are the lock landmarks?', 'A chained group marked 1 sits in the lower-left half and a gold key is visible nearer the center. Shark-shaped pieces and yellow submarine-shaped pieces provide additional board landmarks.'],
+      ['How should the opening be used?', 'Start the compilation from this reviewed frame and compare both order portraits, the empty holding bar, and the chain-key positions. The note does not infer the exact unlock sequence.']
+    ]
+  },
+  106: {
+    videoId: 'II9BEEDCGZ0', checkedOn: '2026-12-02', seconds: 296, counterGoal: 183,
+    description: 'Level 106 compilation notes record the 0/183 opening, two pale-blue orders, an empty holding bar, and rainbow question-mark bubbles.',
+    sections: [
+      ['What is visible at the Level 106 jump?', 'At about 4:56, the header reads Level 106 and progress is 0/183. Two pale-blue order portraits both show 0/3, and the other bowls remain plus slots.'],
+      ['Which lower-board objects stand out?', 'Rainbow question-mark bubbles appear around the upper-middle and lower-left areas. Purple, red, yellow, pink, and several blue silhouettes share the board, so compare fins and body shapes as well as color.'],
+      ['Why is the timestamp important?', 'The compilation begins with Level 102, so the 4:56 jump prevents players from replaying the earlier segment. It lands on the reviewed Level 106 opening before the first visible progress.']
+    ]
+  },
+  110: {
+    videoId: 'II9BEEDCGZ0', checkedOn: '2026-12-02', seconds: 656, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 1000, label: 'Confirm the Level 111 home screen after the Level 110 segment' }],
+    description: 'Level 110 compilation notes show the 0/183 opening, yellow submarine and orange-white orders, an empty holding bar, a chained group, a key, and rainbow bubbles.',
+    sections: [
+      ['Which orders open Level 110?', 'At about 10:56, the header reads Level 110 and progress is 0/183. The yellow submarine-shaped order and orange-white fish order both show 0/3.'],
+      ['Where are the lock landmarks?', 'A chained group marked 1 appears on the lower-left side and a gold key sits nearer the lower middle. Rainbow question-mark bubbles and several similarly colored fish surround them.'],
+      ['Where does the segment end?', 'At about 16:41, the recording shows the home screen with Level 111 ready. This confirms the Level 110 segment reaches completion before the compilation cuts to Level 114.']
+    ]
+  },
+  114: {
+    videoId: 'II9BEEDCGZ0', checkedOn: '2026-12-02', seconds: 1010, counterGoal: 183,
+    extraCheckpoints: [{ seconds: 1446, label: 'Confirm the Level 115 home screen after Level 114 is completed' }],
+    description: 'Level 114 compilation notes capture the 0/183 opening, purple and pale orders, an empty holding bar, a large frozen group, and a rainbow question-mark bubble.',
+    sections: [
+      ['What identifies the final compilation segment?', 'At about 16:50, the header reads Level 114 and progress is 0/183. The purple order and pale fish order both show 0/3, with two plus bowls to the right.'],
+      ['Which obstacle anchors the opening?', 'A large frozen circular group occupies the upper-left portion of the board, while a rainbow question-mark bubble appears lower down. Green, pink, blue, and red fish are split among the remaining groups.'],
+      ['What confirms the recording reaches the end?', 'Near 24:07, the home screen shows Level 115 ready to start. This confirms the final compilation segment completes Level 114.']
+    ]
   }
 };
 

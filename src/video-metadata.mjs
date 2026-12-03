@@ -825,7 +825,22 @@ const replacementVideoMetadata = {
   39: { videoId: 'LbVHMyOSAio', uploadDate: '2026-09-16T00:28:23-07:00', checkedOn: '2026-10-28' },
   40: { videoId: 'LbVHMyOSAio', uploadDate: '2026-09-16T00:28:23-07:00', checkedOn: '2026-10-28' },
   44: { videoId: '8rV7zTXt2fw', uploadDate: '2026-09-03T18:31:04-07:00', checkedOn: '2026-10-28' },
-  48: { videoId: '9zvTlCrtLTg', uploadDate: '2026-09-04T20:41:53-07:00', checkedOn: '2026-10-28' }
+  48: { videoId: '9zvTlCrtLTg', uploadDate: '2026-09-04T20:41:53-07:00', checkedOn: '2026-10-28' },
+  54: { videoId: 'iLya22AP8tc', uploadDate: '2026-09-03T20:59:18-07:00', checkedOn: '2026-12-02' },
+  58: { videoId: 'jFXzpxqXfzI', uploadDate: '2026-09-04T20:42:08-07:00', checkedOn: '2026-12-02' },
+  62: { videoId: 'okfUwdhtFec', uploadDate: '2026-09-04T20:42:34-07:00', checkedOn: '2026-12-02' },
+  66: { videoId: 'Io58iPmBaMw', uploadDate: '2026-09-04T20:42:50-07:00', checkedOn: '2026-12-02' },
+  74: { videoId: 'bJHQZFcIMag', uploadDate: '2026-09-08T16:39:17-07:00', checkedOn: '2026-12-02' },
+  78: { videoId: '2rD2ZhjNXdA', uploadDate: '2026-09-10T20:23:43-07:00', checkedOn: '2026-12-02' },
+  82: { videoId: '2rD2ZhjNXdA', uploadDate: '2026-09-10T20:23:43-07:00', checkedOn: '2026-12-02' },
+  86: { videoId: '2rD2ZhjNXdA', uploadDate: '2026-09-10T20:23:43-07:00', checkedOn: '2026-12-02' },
+  90: { videoId: 'TSBnhAMRCmc', uploadDate: '2026-09-10T20:23:59-07:00', checkedOn: '2026-12-02' },
+  94: { videoId: 'TSBnhAMRCmc', uploadDate: '2026-09-10T20:23:59-07:00', checkedOn: '2026-12-02' },
+  98: { videoId: 'TSBnhAMRCmc', uploadDate: '2026-09-10T20:23:59-07:00', checkedOn: '2026-12-02' },
+  102: { videoId: 'II9BEEDCGZ0', uploadDate: '2026-09-10T20:24:10-07:00', checkedOn: '2026-12-02' },
+  106: { videoId: 'II9BEEDCGZ0', uploadDate: '2026-09-10T20:24:10-07:00', checkedOn: '2026-12-02' },
+  110: { videoId: 'II9BEEDCGZ0', uploadDate: '2026-09-10T20:24:10-07:00', checkedOn: '2026-12-02' },
+  114: { videoId: 'II9BEEDCGZ0', uploadDate: '2026-09-10T20:24:10-07:00', checkedOn: '2026-12-02' }
 };
 
 export const videoMetadata = { ...historicalVideoMetadata, ...replacementVideoMetadata };

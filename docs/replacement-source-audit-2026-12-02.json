@@ -1,0 +1,36 @@
+{
+  "checkedOn": "2026-12-02",
+  "source": {
+    "name": "あーるのスマホゲーch",
+    "channelUrl": "https://www.youtube.com/@%E3%81%82%E3%83%BC%E3%82%8B%E3%81%AE%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%B2%E3%83%BCch"
+  },
+  "scope": "Previously unintegrated playable replacements within the existing Level 1-170 site range",
+  "result": {
+    "addedLevels": [54, 58, 62, 66, 74, 78, 82, 86, 90, 94, 98, 102, 106, 110, 114],
+    "playableBefore": 42,
+    "playableAfter": 57,
+    "historicalNotesOnlyAfter": 113
+  },
+  "videos": [
+    { "level": 54, "videoId": "iLya22AP8tc", "startSeconds": 0, "reviewSeconds": 10, "completionSeconds": 730, "completionEvidence": "Level 55 home screen", "uploadDate": "2026-09-03T20:59:18-07:00" },
+    { "level": 58, "videoId": "jFXzpxqXfzI", "startSeconds": 0, "reviewSeconds": 12, "completionSeconds": 382, "completionEvidence": "Level 59 home screen", "uploadDate": "2026-09-04T20:42:08-07:00" },
+    { "level": 62, "videoId": "okfUwdhtFec", "startSeconds": 0, "reviewSeconds": 11, "completionSeconds": 375, "completionEvidence": "Level 63 home screen", "uploadDate": "2026-09-04T20:42:34-07:00" },
+    { "level": 66, "videoId": "Io58iPmBaMw", "startSeconds": 0, "reviewSeconds": 10, "completionSeconds": 570, "completionEvidence": "Victory at 183/183", "uploadDate": "2026-09-04T20:42:50-07:00" },
+    { "level": 74, "videoId": "bJHQZFcIMag", "startSeconds": 0, "reviewSeconds": 10, "completionSeconds": 323, "completionEvidence": "Level 75 home screen", "uploadDate": "2026-09-08T16:39:17-07:00" },
+    { "level": 78, "videoId": "2rD2ZhjNXdA", "startSeconds": 0, "reviewSeconds": 13, "completionSeconds": 295, "completionEvidence": "Level 79 home screen", "uploadDate": "2026-09-10T20:23:43-07:00" },
+    { "level": 82, "videoId": "2rD2ZhjNXdA", "startSeconds": 305, "reviewSeconds": 305, "completionEvidence": "Compilation segment visually identified as Level 82", "uploadDate": "2026-09-10T20:23:43-07:00" },
+    { "level": 86, "videoId": "2rD2ZhjNXdA", "startSeconds": 788, "reviewSeconds": 788, "completionSeconds": 1195, "completionEvidence": "Level 87 home screen", "uploadDate": "2026-09-10T20:23:43-07:00" },
+    { "level": 90, "videoId": "TSBnhAMRCmc", "startSeconds": 0, "reviewSeconds": 12, "completionEvidence": "Compilation segment visually identified as Level 90", "uploadDate": "2026-09-10T20:23:59-07:00" },
+    { "level": 94, "videoId": "TSBnhAMRCmc", "startSeconds": 640, "reviewSeconds": 640, "completionSeconds": 1000, "completionEvidence": "Level 95 home screen", "uploadDate": "2026-09-10T20:23:59-07:00" },
+    { "level": 98, "videoId": "TSBnhAMRCmc", "startSeconds": 1038, "reviewSeconds": 1038, "completionSeconds": 1435, "completionEvidence": "Victory at 183/183", "uploadDate": "2026-09-10T20:23:59-07:00" },
+    { "level": 102, "videoId": "II9BEEDCGZ0", "startSeconds": 0, "reviewSeconds": 10, "completionEvidence": "Compilation segment visually identified as Level 102", "uploadDate": "2026-09-10T20:24:10-07:00" },
+    { "level": 106, "videoId": "II9BEEDCGZ0", "startSeconds": 296, "reviewSeconds": 296, "completionEvidence": "Compilation segment visually identified as Level 106", "uploadDate": "2026-09-10T20:24:10-07:00" },
+    { "level": 110, "videoId": "II9BEEDCGZ0", "startSeconds": 656, "reviewSeconds": 656, "completionSeconds": 1000, "completionEvidence": "Level 111 home screen", "uploadDate": "2026-09-10T20:24:10-07:00" },
+    { "level": 114, "videoId": "II9BEEDCGZ0", "startSeconds": 1010, "reviewSeconds": 1010, "completionSeconds": 1446, "completionEvidence": "Level 115 home screen", "uploadDate": "2026-09-10T20:24:10-07:00" }
+  ],
+  "limitations": [
+    "The uploader does not provide a verifiable Android package ID or exact app build.",
+    "Board notes describe observed checkpoints and are not presented as independently reproduced tap-by-tap solutions.",
+    "No new low-level upload was found in the channel's newest visible entries; this release integrates older public videos that were not previously mapped."
+  ]
+}

@@ -8,6 +8,10 @@
 - OA GAME individual videos: Levels 15–22.
 - Dũng Trịnh compilation `LbVHMyOSAio`: Levels 23–24, 26–28, and 30–40 in this release.
 - あーるのスマホゲーch individual videos: Levels 25, 44, and 48.
+- あーるのスマホゲーch individual videos added 2026-12-02: Levels 54, 58, 62, 66, and 74.
+- あーるのスマホゲーch compilation `2rD2ZhjNXdA`: Levels 78, 82, and 86.
+- あーるのスマホゲーch compilation `TSBnhAMRCmc`: Levels 90, 94, and 98.
+- あーるのスマホゲーch compilation `II9BEEDCGZ0`: Levels 102, 106, 110, and 114.
 - Ashwini.R `0AVU4tQCr5I`: Level 29.
 
 The visible game UI matches the mobile Fish Sort version covered by this guide: level header, order bowls, five holding slots, fish artwork, bubbles, and boosters. None of the replacement uploaders supplied a verifiable Android package ID or exact app build, so pages tell users to compare the opening board before following later moves.
@@ -47,6 +51,21 @@ The visible game UI matches the mobile Fish Sort version covered by this guide: 
 | 40 | `LbVHMyOSAio` | 1:33:00 |
 | 44 | `8rV7zTXt2fw` | 0:00 |
 | 48 | `9zvTlCrtLTg` | 0:00 |
+| 54 | `iLya22AP8tc` | 0:00 |
+| 58 | `jFXzpxqXfzI` | 0:00 |
+| 62 | `okfUwdhtFec` | 0:00 |
+| 66 | `Io58iPmBaMw` | 0:00 |
+| 74 | `bJHQZFcIMag` | 0:00 |
+| 78 | `2rD2ZhjNXdA` | 0:00 |
+| 82 | `2rD2ZhjNXdA` | 5:05 |
+| 86 | `2rD2ZhjNXdA` | 13:08 |
+| 90 | `TSBnhAMRCmc` | 0:00 |
+| 94 | `TSBnhAMRCmc` | 10:40 |
+| 98 | `TSBnhAMRCmc` | 17:18 |
+| 102 | `II9BEEDCGZ0` | 0:00 |
+| 106 | `II9BEEDCGZ0` | 4:56 |
+| 110 | `II9BEEDCGZ0` | 10:56 |
+| 114 | `II9BEEDCGZ0` | 16:50 |
 
 These start values point to the level opening or its immediate opening transition. Board-note timestamps may be later when a clearer counter, order portrait, or obstacle state was needed.
 
@@ -54,8 +73,8 @@ These start values point to the level opening or its immediate opening transitio
 
 - Pages render a YouTube player and VideoObject schema only when `entry.available` is true.
 - The original Daisy Gaming mappings remain attached to historical notes for Levels without replacements, but the deleted videos are not embedded or linked as playable sources.
-- Current playable set: Levels 1–40, 44, and 48 (42 pages).
-- Historical-note-only set: 128 pages.
+- Current playable set: Levels 1–40, 44, 48, 54, 58, 62, 66, 74, 78, 82, 86, 90, 94, 98, 102, 106, 110, and 114 (57 pages).
+- Historical-note-only set: 113 pages.
 
 ## Verification
 
